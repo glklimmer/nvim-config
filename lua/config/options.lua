@@ -6,4 +6,4 @@ vim.g.snacks_animate = false
 
 vim.g.lazyvim_picker = "telescope"
 
-vim.lsp.set_log_level("WARN")
+vim.lsp.log.set_level("WARN")
